@@ -1,0 +1,24 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: rating                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5        44.50000      8.90000      5.39    0.0116
+Error                  10        16.50000      1.65000                    
+Corrected Total        15        61.00000                                 
+
+Root MSE           1.28452    R-Square            0.7295
+Dependent Mean       5.75000    Adj R-Sq            0.5943
+Coeff Var         22.33953
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   3.50000         0.78661      4.45    0.0012
+tuition           1  -0.00000         0.64226     -0.00    1.0000
+teaching          1   1.75000         0.64226      2.72    0.0214
+placement         1   2.75000         0.64226      4.28    0.0016
+emphasis          1  -0.50000         0.64226     -0.78    0.4543
+ecommerce         1   0.50000         0.64226      0.78    0.4543
