@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_conjoint_analysis_exam",
+  "source_file": "code/conjoint_analysis_exam.sas",
+  "source_blob_sha": "a464ba3ec7bce91d995f66949155ab7a9c902b36",
+  "source_commit": "6ba845098ae7f2e16b2fbe6d79589b82783caf94",
+  "notes": "Conjoint analysis: inline datalines design matrix (16 profiles x 5 binary attributes + rating), then PROC REG modeling rating on the 5 attributes. Fully self-contained (inline datalines); no edits needed to run."
+}
